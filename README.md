@@ -84,6 +84,11 @@ It also fixes two shapes rather than dropping them: ranges are split into atomic
 
 ---
 
+## Live
+
+**https://v1-erudite.vercel.app** — deployed on Vercel, auto-deploys from `main`.
+See `DEPLOY.md` for the token setup, rollback and troubleshooting.
+
 ## Run it
 
 ```bash
@@ -101,6 +106,11 @@ python3 -m tests.run_v1               # 49 assertions, no API key required
 ---
 
 ## Deploy to Vercel
+
+### Already deployed
+
+The site is live at **https://v1-erudite.vercel.app** and redeploys on every push to `main`.
+The steps below are the from-scratch path and the recovery path.
 
 ### 1. Push to GitHub
 

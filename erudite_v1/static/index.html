@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Erudite — a citation-gated admissions and funding counselor for Bangladeshi students applying to US universities.">
+<title>Erudite</title>
+<style>
+  :root{
+    --bg:#0c0d10; --panel:#15171c; --panel-2:#1c1f26; --line:#262a33;
+    --fg:#e9eaee; --mut:#8b909c; --dim:#5f6572;
+    --accent:#3b6ef6; --accent-2:#2a56d0;
+    --ok:#34c38f; --warn:#f0b429; --bad:#f0616d;
+    --serif: ui-serif, Georgia, "Times New Roman", serif;
+    --sans: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg); font-family:var(--sans);
+    font-size:16px; line-height:1.55; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased; height:100dvh;
+  }
+  header{
+    padding:14px 18px; border-bottom:1px solid var(--line);
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    background:linear-gradient(180deg,#101218,#0c0d10);
+  }
+  .brand{display:flex; align-items:baseline; gap:10px}
+  .brand b{font-family:var(--serif); font-size:20px; letter-spacing:.2px}
+  .brand span{color:var(--mut); font-size:12px}
+  .status{display:flex; align-items:center; gap:6px; font-size:12px; color:var(--mut)}
+  .dot{width:7px; height:7px; border-radius:50%; background:var(--dim)}
+  .dot.on{background:var(--ok); box-shadow:0 0 8px rgba(52,195,143,.6)}
+  .dot.off{background:var(--warn)}
+  #log{flex:1; overflow-y:auto; padding:22px 18px 8px; display:flex; flex-direction:column; gap:16px; scroll-behavior:smooth}
+  .wrap{max-width:780px; margin:0 auto; width:100%; display:flex; flex-direction:column; gap:16px}
+  .m{max-width:88%; animation:rise .18s ease-out}
+  @keyframes rise{from{opacity:0; transform:translateY(4px)}to{opacity:1; transform:none}}
+  .u{align-self:flex-end; background:var(--accent); color:#fff; padding:10px 14px; border-radius:16px 16px 4px 16px}
+  .b{align-self:flex-start; background:var(--panel); border:1px solid var(--line); padding:14px 16px; border-radius:16px 16px 16px 4px}
+  .b p{margin:0 0 10px} .b p:last-child{margin-bottom:0}
+  .b .lead{color:var(--fg)}
+  .b .src{
+    margin-top:12px; padding-top:10px; border-top:1px solid var(--line);
+    font-family:var(--mono); font-size:11.5px; line-height:1.5; color:var(--mut);
+    white-space:pre-wrap; word-break:break-word;
+  }
+  .b .src b{color:var(--fg); font-weight:600}
+  .tag{display:inline-block; font-size:11px; padding:2px 8px; border-radius:999px; margin-bottom:8px;
+       border:1px solid var(--line); color:var(--mut); font-family:var(--mono)}
+  .tag.refuse{border-color:#4a2b2f; color:#ff9aa2; background:#1d1416}
+  .tag.mentor{border-color:#2b3a4a; color:#9ac4ff; background:#121820}
+  .tag.answer{border-color:#24402f; color:#7ee2b8; background:#0f1a15}
+  .meta{font-size:11px; color:var(--dim); margin-top:8px; font-family:var(--mono)}
+  .thinking{align-self:flex-start; color:var(--mut); font-size:14px; padding:8px 4px}
+  .thinking i{display:inline-block; animation:blink 1.2s infinite}
+  .thinking i:nth-child(2){animation-delay:.2s}
+  .thinking i:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,80%,100%{opacity:.2}40%{opacity:1}}
+  #suggest{max-width:780px; margin:0 auto; width:100%; padding:0 18px 8px; display:flex; flex-wrap:wrap; gap:8px}
+  .chip{
+    font-size:13px; padding:7px 12px; border-radius:999px; border:1px solid var(--line);
+    background:var(--panel-2); color:var(--fg); cursor:pointer; transition:border-color .15s, background .15s;
+  }
+  .chip:hover{border-color:var(--accent); background:#1a2233}
+  form{
+    border-top:1px solid var(--line); padding:12px 18px calc(12px + env(safe-area-inset-bottom));
+    background:var(--bg);
+  }
+  .inputrow{max-width:780px; margin:0 auto; display:flex; gap:10px; align-items:flex-end}
+  textarea{
+    flex:1; resize:none; min-height:48px; max-height:160px; padding:13px 14px;
+    background:var(--panel); color:var(--fg); border:1px solid var(--line);
+    border-radius:14px; font:inherit; line-height:1.4;
+  }
+  textarea:focus{outline:none; border-color:var(--accent)}
+  button{
+    background:var(--accent); color:#fff; border:0; border-radius:14px; padding:0 18px;
+    height:48px; font:inherit; font-weight:600; cursor:pointer; transition:background .15s;
+  }
+  button:hover{background:var(--accent-2)}
+  button:disabled{opacity:.45; cursor:not-allowed}
+  footer{max-width:780px; margin:0 auto; width:100%; padding:0 18px 10px; color:var(--dim); font-size:11.5px}
+  .err{align-self:center; color:var(--bad); font-size:13px}
+  @media (max-width:560px){
+    .m{max-width:94%} header{padding:12px 14px} .brand b{font-size:18px}
+    #log{padding:16px 14px 8px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <b>Erudite</b>
+    <span id="cov">admissions &amp; funding, with sources</span>
+  </div>
+  <div class="status"><span class="dot" id="dot"></span><span id="mode">connecting</span></div>
+</header>
+
+<div id="log">
+  <div class="wrap" id="msgwrap">
+    <div class="m b">
+      <span class="tag answer">hello</span>
+      <p class="lead">I'm Erudite. I answer with facts I can cite, and I say so when I can't.</p>
+      <p>I cover <b>Princeton, MIT, Duke, Williams and NYU</b>, plus F-1 visas, US application mechanics, essay critique and aid policy. Every number I give you comes from an official source, with the date I checked it.</p>
+      <p>Ask in English, Banglish or Bangla. What would you like to know?</p>
+    </div>
+  </div>
+</div>
+
+<div id="suggest">
+  <button class="chip">What does Princeton cost?</button>
+  <button class="chip">Is MIT need-blind for internationals?</button>
+  <button class="chip">How much is the F-1 visa fee?</button>
+  <button class="chip">What are Duke's aid deadlines?</button>
+  <button class="chip">Where should I start?</button>
+</div>
+
+<form id="f">
+  <div class="inputrow">
+    <textarea id="t" rows="1" placeholder="Ask in English or Banglish…" autofocus></textarea>
+    <button id="send" type="submit">Send</button>
+  </div>
+  <footer>Not legal or immigration advice. Numbers are from official sources, checked on the date shown. Verify before you act.</footer>
+</form>
+
+<script>
+(() => {
+  const log = document.getElementById('log');
+  const wrap = document.getElementById('msgwrap');
+  const form = document.getElementById('f');
+  const ta = document.getElementById('t');
+  const send = document.getElementById('send');
+  const dot = document.getElementById('dot');
+  const mode = document.getElementById('mode');
+  const cov = document.getElementById('cov');
+  const history = [];
+  let busy = false;
+
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  // Render the model's prose, then the code-rendered source block. The source block is
+  // never trusted to the model: it is the renderer's own footnote text.
+  function botEl(data) {
+    const el = document.createElement('div');
+    el.className = 'm b';
+    const tag = data.kind === 'refusal' ? 'refuse'
+              : data.kind === 'mentor' ? 'mentor'
+              : data.kind === 'clarify' ? 'mentor' : 'answer';
+    const label = data.kind === 'refusal' ? 'refused'
+                : data.kind === 'mentor' ? 'roadmap'
+                : data.kind === 'clarify' ? 'question' : 'sourced';
+
+    const body = String(data.text || '');
+    const cut = body.indexOf('\n\nSources:');
+    const prose = cut >= 0 ? body.slice(0, cut) : body;
+    const sources = cut >= 0 ? body.slice(cut + 10) : '';
+
+    const paras = prose.split(/\n{2,}/).map(p => {
+      let h = esc(p.trim());
+      h = h.replace(/\n/g, '<br>');
+      // in-text footnote markers
+      h = h.replace(/\[(\d+)\]/g, '<sup style="color:var(--mut)">[$1]</sup>');
+      return `<p>${h}</p>`;
+    }).join('');
+
+    let src = '';
+    if (sources.trim()) {
+      src = `<div class="src"><b>Sources</b>\n${esc(sources.trim())}</div>`;
+    }
+    const meta = [];
+    if (data.model && data.model !== 'composer') meta.push(data.model.split('/').pop());
+    else meta.push('composer only');
+    if (data.latency_ms) meta.push((data.latency_ms/1000).toFixed(1) + 's');
+    el.innerHTML = `<span class="tag ${tag}">${label}</span>${paras}${src}
+      <div class="meta">${esc(meta.join(' · '))}</div>`;
+    return el;
+  }
+
+  function addUser(text) {
+    const el = document.createElement('div');
+    el.className = 'm u';
+    el.textContent = text;
+    wrap.appendChild(el);
+    history.push({role: 'user', text});
+    scroll();
+  }
+
+  function thinking() {
+    const el = document.createElement('div');
+    el.className = 'thinking';
+    el.innerHTML = 'reading the sources<i>.</i><i>.</i><i>.</i>';
+    wrap.appendChild(el);
+    scroll();
+    return el;
+  }
+
+  function scroll() { log.scrollTop = log.scrollHeight; }
+
+  async function ask(text) {
+    if (busy || !text.trim()) return;
+    busy = true; send.disabled = true;
+    addUser(text.trim());
+    const th = thinking();
+    try {
+      const r = await fetch('/api/chat', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({message: text.trim(), history: history.slice(-4)})
+      });
+      const data = await r.json();
+      th.remove();
+      if (!r.ok) {
+        const e = document.createElement('div');
+        e.className = 'err';
+        e.textContent = data.error || 'Something went wrong. Try again.';
+        wrap.appendChild(e);
+      } else {
+        wrap.appendChild(botEl(data));
+        history.push({role: 'assistant', text: data.text});
+      }
+    } catch (e) {
+      th.remove();
+      const err = document.createElement('div');
+      err.className = 'err';
+      err.textContent = 'Connection problem. Check your network and try again.';
+      wrap.appendChild(err);
+    }
+    busy = false; send.disabled = false; ta.focus(); scroll();
+  }
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = ta.value;
+    ta.value = ''; ta.style.height = 'auto';
+    ask(v);
+  });
+
+  ta.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      form.requestSubmit();
+    }
+  });
+
+  ta.addEventListener('input', () => {
+    ta.style.height = 'auto';
+    ta.style.height = Math.min(ta.scrollHeight, 160) + 'px';
+  });
+
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => ask(chip.textContent));
+  });
+
+  // health + coverage, so the student can see what exists before asking
+  fetch('/api/health').then(r => r.json()).then(d => {
+    if (d.ok) {
+      dot.className = 'dot on';
+      mode.textContent = (d.rows || 0) + ' checked facts';
+    } else {
+      dot.className = 'dot off';
+      mode.textContent = 'degraded';
+    }
+  }).catch(() => { dot.className = 'dot off'; mode.textContent = 'offline'; });
+
+  fetch('/api/coverage').then(r => r.json()).then(d => {
+    if (d.schools) {
+      const names = Object.keys(d.schools);
+      if (names.length) cov.textContent = names.join(' · ') + ' · visa · applications';
+    }
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+claim_id	school	topic	claim	value	unit	value_num	value_max	status	source_ids	grade	accessed	valid_until	freshness	source_quote	origin	derived_from	flag
+mit.policy.type	mit	aid	MIT international aid policy type	Type A (need-blind intl + full need + no required loans)	text			verified	S18,S21,S22	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.policy.need_blind_intl	mit	aid	Need-blind for international applicants	true	bool			verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.policy.no_required_loans	mit	aid	Packages designed so students should not need loans	true; 88% graduate debt-free	text			verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.policy.merit_aid	mit	aid	Institutional merit aid for undergraduates	none (all need-based)	text			verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.admit.overall.class2029	mit	admissions	Class of 2029 overall admit rate	4.6% (29,281 applied / 1,334 admitted)	pct	4.6		verified	S03,S22	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.admit.intl.class2029	mit	admissions	Class of 2029 international admit rate	1.96% (6,926 applied / 136 admitted)	pct	1.96		verified	S03	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.admit.ea.class2029	mit	admissions	Class of 2029 Early Action	12,052 applied / 721 admitted; 7,486 deferred; 175 deferred admitted in RA	text			verified	S03	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.act.middle50	mit	admissions	Middle 50% ACT composite of enrolled first-years (Fall 2025)	34-35	text	34	35	verified	S22	A	2026-10-28	2028-10-27	biennial	34–35	legacy		cite_only
+mit.deadline.ea	mit	admissions	Early Action deadline	1 November	text			verified	S05	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.deadline.ra	mit	admissions	Regular Action deadline	4 January	text			verified	S05	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.deadline.aid_ea	mit	aid	Early Action financial aid deadline	30 November	text			verified	S20	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.deadline.aid_ra	mit	aid	Regular Action financial aid deadline	15 February	text			verified	S20	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.test.required	mit	admissions	SAT or ACT required	true	bool			verified	S07	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.test.english	mit	admissions	English proficiency tests accepted	TOEFL/IELTS/PTE/Cambridge/Duolingo; thresholds per S07	text			verified	S07	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.curriculum.no_bd_rule	mit	admissions	Official Bangladesh-specific curriculum rule	none found; no WES/ECE requirement found	text			negative_finding	S09	A	2026-10-28	2027-10-28	cycle		legacy		negative
+mit.legacy.not_considered	mit	admissions	Legacy/alumni relation in admissions	not considered	text			verified	S02,S16,S22	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.interest.not_considered	mit	admissions	Level of applicant's interest	not considered	text			verified	S22	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.merit.none	mit	aid	Merit scholarships	none	text			verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.coa.2026_27	mit	aid	Cost of attendance 2026–27	$92,760 before aid (plus travel allowance)	USD	92760.0		verified	S19	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.h6.recipients	mit	aid	H6 international aid recipients	411	count	411.0		verified	S22	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.h6.avg_award	mit	aid	H6 average international aid award	$81,991	USD	81991.0		verified	S22	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.h6.total	mit	aid	H6 total international aid	$33,698,421	USD	33698421.0		verified	S22	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.intl.enrollment	mit	aid	International undergraduate enrollment	529	count	529.0		verified	S22	A	2026-10-28	2028-10-27	biennial		legacy		
+mit.aid.budget	mit	aid	Need-based scholarships awarded 2025–26	$176 million	text			verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.aid.recipients_pct	mit	aid	Full-time undergraduates receiving an MIT Scholarship	58%	pct	58.0		verified	S18	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.aid.income_bands	mit	aid	Median scholarship / net price by income band	0-100	text	0	100	verified	S18	A	2026-10-28	2027-10-28	cycle	$0–100k: $85,236 / $0; $100–200k: $67,848 / $19,734; >$200k: $37,750 / $49,083	legacy		cite_only
+mit.aid.zero_parent	mit	aid	$0 parent contribution threshold	Families under $100,000 (framed for American families in MIT News)	text			verified	S18,S26	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.aid.non_us_translation	mit	aid	Non-US tax returns accepted with English translation; professional translation not required	true	bool			verified	S21	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.aid.four_year	mit	aid	Fixed four-year dollar guarantee for ordinary international aid	none found; annual reapplication by 15 February	text			negative_finding	S20	A	2026-10-28	2027-10-28	cycle		legacy		negative
+mit.essay.not_writing_test	mit	essays	"""MIT describes essays as """"not a writing test"""""""	true	bool			verified	S06	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.activities.limit	mit	essays	Activities list limit	4 items	text			verified	S06	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.interview.waived	mit	admissions	Interview waived if unavailable; no adverse effect	true	bool			verified	S08	A	2026-10-28	2027-10-28	cycle		legacy		
+mit.officer.no_formula	mit	officer_insights	MIT officers state there is no formula	true	bool			verified	S10,S11	B	2026-10-28	2027-10-28	cycle		legacy		
+mit.officer.scores_threshold	mit	officer_insights	Scores not considered beyond readiness threshold	true	bool			verified	S17	B	2026-10-28	2027-10-28	cycle		legacy		
+mit.officer.no_legacy	mit	officer_insights	MIT does not consider legacy	true	bool			verified	S16,S22	B	2026-10-28	2027-10-28	cycle		legacy		
+mit.officer.no_quotas	mit	officer_insights	No quotas by school/state/region	true	bool			verified	S02	B	2026-10-28	2027-10-28	cycle		legacy		
+mit.case.afsana	mit	profiles	Afsana Akter admitted MIT 2025	EGMO 2022 HM, 2023 bronze, 2024 HM	text			verified_public	S28,S44	A	2026-10-28	2027-10-28	cycle		legacy		
+visa.ds.status	visa	visa	D/S final rule status	blocked nationwide by preliminary injunction 14 Sep 2026; on appeal; still blocked as of 29 Oct 2026; merits motions 30 Oct, replies 2 Nov, 1st Cir. brief 9 Nov	text			verified	S35,S36,S94	A	2026-10-29	2026-11-04	weekly		legacy		
+visa.ds.if_revived	visa	visa	D/S rule if revived	4-year cap; EOS via USCIS; 30-day grace; program-change restrictions	text			verified	S35	A	2026-10-28	2026-11-04	weekly		legacy		
+visa.social_media	visa	visa	Social-media vetting for F/M/J	active since 18 Jun 2025; 1 Oct 2026 expansion added I/TN/TD only; disclose 5 years; public profiles	text			verified	S38	A	2026-10-29	2027-10-28	annual		legacy		
+visa.travel_ban.bd	visa	visa	Bangladesh on F/M/J travel-ban list	not on full (19) or partial (19 + Turkmenistan immigrant-only) list	text			verified	S37	A	2026-10-29	2027-10-28	annual		legacy		
+visa.immigrant_pause	visa	visa	75-country immigrant-visa pause	vacated 21 Aug 2026; never covered F-1	text			verified	S94	A	2026-10-29	2027-10-28	annual		legacy		
+visa.fees	visa	visa	F-1 fees	MRV $185; SEVIS $350; Visa Integrity Fee $250 at issuance (not on State fee schedule; uneven)	text			verified	S95,S96,S40	A	2026-10-29	2027-10-28	annual		legacy		
+visa.cpt	visa	visa	CPT guidance change	SEVP narrowed CPT Aug 2026; in effect; challenged; PI hearing 6 Nov 2026	text			verified	S99	A	2026-10-29	2026-11-04	weekly		legacy		
+visa.dhaka.wait	visa	visa	Dhaka F/M/J wait time	1.5 months on 21 Oct 2026; B1/B2 8.5 months	text			verified	S100	A	2026-10-29	2026-11-04	weekly		legacy		
+visa.refusal.bd	visa	visa	Bangladesh F-1 refusal rate	73% in 2025 (published Apr 2026); not a 2026 figure	text			verified	S141,S102	B	2026-04-30	2027-04-28	annual		legacy		
+visa.221g	visa	visa	221(g) document deadline	generally one year to supply documents; then reapply and pay again	text			verified	S103	A	2026-10-29	2027-10-28	annual		legacy		
+visa.b1b2.bond	visa	visa	B1/B2 bond for Bangladeshi nationals	up to $15,000 from 21 Jan 2026; not applicable to F-1	text			verified	S39	A	2026-10-28	2027-10-28	annual		legacy		
+visa.i20.funds	visa	visa	I-20 proof-of-funds standard	total COA; 12 months or full program; liquid, current, documented	text			verified	S23	A	2026-10-28	2027-10-28	annual		legacy		
+visa.i20.unacceptable	visa	visa	Unacceptable proof of funds	real estate, accountant statements, tax returns, crypto, credit cards, retirement, stocks (narrow exceptions)	text			verified	S23	A	2026-10-28	2027-10-28	annual		legacy		
+williams.policy.type	williams	aid	Williams international aid policy type	Type C (need-aware intl + full need + no loans/work)	text			verified	S58,S60	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.policy.need_aware	williams	aid	Need-aware for international applicants	true	bool			verified	S58	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.policy.no_loans_work	williams	aid	No loans and no work requirement in need-based aid	true	bool			verified	S49,S50,S60	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.policy.four_year	williams	aid	International aid guaranteed for all four years	true	bool			verified	S60	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.admit.class2029	williams	admissions	Class of 2029 overall admit rate	8.6% (15,520 applied / 1,336 admitted / 567 enrolled)	pct	8.6		verified	S49,S50,S51	A	2026-10-28	2028-10-27	biennial		legacy		
+williams.admit.ed2029	williams	admissions	Class of 2029 Early Decision	257/964 admitted (26.6%); 44% of entering class	text			verified	S49,S52	A	2026-10-28	2028-10-27	biennial		legacy		
+williams.test.optional	williams	admissions	SAT/ACT policy	"""Test optional (""""truly test optional"""")"""	text			verified	S56,S57	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.essay.no_supplement	williams	essays	Supplemental essay	None required; optional academic writing sample	text			verified	S57	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.interview.none	williams	admissions	Admissions interview	"""Not conducted; CDS """"Not considered"""""""	text			verified	S56,S50	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.cds.c7	williams	admissions	CDS C7 key ratings	Character/rigor/class rank/GPA/recs Very Important; essay/ECs/talent/first-gen/volunteer/work Important; tests Considered; interview Not considered; alumni relation Considered	text			verified	S50	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.coa.2026_27	williams	aid	Comprehensive cost 2026–27	$95,960 (tuition $76,300 + housing $9,830 + meals $9,490 + activities/fees $340; excludes books/personal/travel)	USD	95960.0		verified	S62	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.h6.avg_award	williams	aid	H6 average international aid award	$94,807	USD	94807.0		verified	S50,S58	A	2026-10-28	2028-10-27	biennial		legacy		
+williams.h6.total	williams	aid	H6 total international aid	$11,661,308	USD	11661308.0		verified	S50	A	2026-10-28	2028-10-27	biennial		legacy		
+williams.intl.enrollment	williams	aid	International degree-seeking undergraduates	191 (196 incl. non-degree; 60 first-years)	text			verified	S50	A	2026-10-28	2028-10-27	biennial		legacy		
+williams.aid.recipients_pct	williams	aid	Undergraduates receiving need-based aid	53%; 28% of aided families pay $0; 19% Pell	text			verified	S49	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.merit.none	williams	aid	Institutional merit scholarships	None (H2A = 0)	text			verified	S50	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.aid.deadline_conflict	williams	aid	Aid deadline guidance	Requirements page says aid due with application (ED 15 Nov; RD 5 Jan); CSS fee-waiver page says internationals may submit after admission	text			discrepancy	S60,S61	A	2026-10-28	2027-10-28	cycle		legacy		discrepancy
+williams.visa.sevis_paid	williams	visa	SEVIS fee for aided internationals	Williams pays the I-901 SEVIS fee for aid recipients before issuing the I-20	text			verified	S59	A	2026-10-28	2027-10-28	cycle		legacy		
+williams.intl_admit_rate	williams	admissions	Published international admit rate	Not found; international cohort 60/584 first-years (10.2%), 191 degree-seeking intl undergrads (196 incl. non-degree)	text			negative_finding	S50	A	2026-10-28	2027-10-28	cycle		legacy		negative
+williams.curriculum.no_bd_rule	williams	admissions	Bangladesh-specific curriculum requirement	None found; strongest available program expected	text			negative_finding	S55	A	2026-10-28	2027-10-28	cycle		legacy		negative
+nyu.policy.type	nyu	aid	NYU international aid policy type	Type C (NYC first-year Promise) with a Type D shadow	text			verified	S73,S74	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.policy.need_aware	nyu	aid	Need-aware for international applicants	true	bool			verified	S73,S83	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.promise.full_need	nyu	aid	NYU Promise full-need commitment	First-year NYC admits who apply for aid by the deadline get 100% of demonstrated need, regardless of citizenship	text			verified	S73,S74	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.promise.tuition_free	nyu	aid	NYU Promise tuition-free threshold	Family income under $100,000 with typical assets: no tuition	text			verified	S73	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.promise.other_costs	nyu	aid	NYU Promise coverage beyond tuition	If need exceeds tuition, grant aid goes toward other educational expenses	text			verified	S73	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.promise.loans	nyu	aid	Loans in first-year NYC Promise	No expectation of loans for traditional first-year NYC students	text			verified	S74	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.admit.overall	nyu	admissions	Overall admit rate 2025–26	9.1% (114,125 applied / 10,340 admitted / 5,662 enrolled)	pct	9.1		verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.admit.nyc2029	nyu	admissions	NYC campus admit rate Class of 2029	7.7%	pct	7.7		verified	S81	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.essay.bridge_builder	nyu	essays	Supplemental essay	"""Optional 250-word """"bridge builder"""" essay, three bullet options; no required """"Why NYU"""" this cycle; verify exact wording in portal"""	text			verified	S111	B	2026-10-29	2027-10-28	cycle		legacy		
+nyu.deadlines	nyu	admissions	Application deadlines	ED I 1 Nov; ED II 1 Jan; RD 5 Jan	text			verified	S71	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.coa.2026_27	nyu	aid	Cost of attendance 2026–27	$100,998 (tuition $68,576 + food/housing $26,438 + books $1,492 + transport $2,438 + personal $2,054)	USD	100998.0		verified	S72	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.h6.recipients	nyu	aid	H6 international aid recipients	342	count	342.0		verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.h6.avg_award	nyu	aid	H6 average international aid award	$36,562	USD	36562.0		verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.h6.total	nyu	aid	H6 total international aid	$12,504,141	USD	12504141.0		verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.intl.enrollment	nyu	aid	International degree-seeking undergraduates	7,391 (7,531 incl. non-degree)	text			verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.h2.need	nyu	aid	Undergraduates with need / need fully met	7,809 need; 1,913 fully met (24.5%)	text			verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.h2.averages	nyu	aid	Average aid package / grant / loan	$64,101 package; $56,510 grant; $11,624 loan	text			verified	S74	A	2026-10-28	2028-10-27	biennial		legacy		
+nyu.h2a.merit	nyu	aid	Institutional non-need grant recipients	1,204 recipients; $37,519 average	text			verified	S74	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.bsa	nyu	community	Bengali Students Association	Founded fall 2005	text			verified	S77	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.intl_admit_rate	nyu	admissions	Published international admit rate	Not found; overall 9.1%, NYC 7.7% are not international rates	text			negative_finding	S74,S81	A	2026-10-28	2027-10-28	cycle		legacy		negative
+nyu.school_specific	nyu	admissions	Admission by school/program	Applicants select a specific NYU school when applying	text			verified	S82	A	2026-10-28	2027-10-28	cycle		legacy		
+nyu.aid.deadline	nyu	aid	Financial aid filing date	CDS lists 1 February; check current cycle and ED deadline	text			verified	S74	A	2026-10-28	2027-10-28	cycle		legacy		
+essay.standard	essay	essays	Strong essay standard	True + specific + mind at work + turn + voice + fit + compression + defensible + prose control + honesty	text			verified	S85-S93	A	2026-10-28	2027-10-28	cycle		legacy		
+essay.conn.corpus	essay	essays	Connecticut College corpus	"""9 real admitted essays with counselor """"Why It Worked"""" commentary"""	text			verified	S85-S92,S105,S106	A	2026-10-29	2027-10-28	cycle		legacy		
+essay.jhu.corpus	essay	essays	Johns Hopkins corpus	5 current essays + committee comments/student reflections	text			verified	S107	A	2026-10-29	2027-10-28	cycle		legacy		
+essay.hamilton.corpus	essay	essays	Hamilton corpus	9 current essays; no per-essay official commentary	text			verified	S108	B	2026-10-29	2027-10-28	cycle		legacy		
+essay.bd.gap	essay	essays	Bangladeshi full-essay corpus	No public full Bangladeshi admitted essay found; named profiles exist but no essay text; consent required	text			negative_finding	S115	C	2026-10-29	2027-10-28	cycle		legacy		negative
+essay.variation	essay	essays	Topic variation	Family duty, hobby, identity, achievement, relationships, cooking, sport all work	text			verified	S85-S92	A	2026-10-28	2027-10-28	cycle		legacy		
+essay.elements_style	essay	prose	Elements of Style 1918 public domain	true; free at Project Gutenberg	text			verified	S93	A	2026-10-28	2027-10-28	cycle		legacy		
+duke.policy.type	duke	aid	Duke international aid policy type	Type C (need-aware intl, full need if admitted, four-year award)	text			verified	S112,S116,S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.policy.need_aware_intl	duke	aid	Foreign citizens requesting aid are read in a separate more competitive pool	true; admit rate usually less than half overall	text			verified	S112	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.policy.full_need	duke	aid	Duke meets 100% of demonstrated need for admitted aid applicants	true (Duke definition)	text			verified	S116,S129	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.policy.four_year_award	duke	aid	Duke issues four-year aid awards to international applicants and auto-renews	true; confirm terms in writing	text			verified	S116	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.policy.one_shot_aid	duke	aid	Foreign citizens must request need-based aid in the original first-year application	true; no later eligibility	text			verified	S112	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.admit.overall_2030	duke	admissions	Class of 2030 overall admit rate	4.7% (61,935 applied / 2,930 admitted)	pct	4.7		verified	S119	A	2026-10-29	2028-10-27	biennial		legacy		
+duke.admit.overall_2029	duke	admissions	Class of 2029 overall admit rate	5.24% (55,541 applied / 2,910 admitted; 1,749 enrolled)	pct	5.24		verified	S118	A	2026-10-29	2028-10-27	biennial		legacy		
+duke.enroll.intl_first_year	duke	admissions	International first-time first-year students Fall 2025	193	count	193.0		verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.enroll.intl_ug	duke	admissions	International degree-seeking undergraduates Fall 2025	716 (738 incl. non-degree)	text			verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.coa.2026_27	duke	aid	2026-27 estimated total cost of attendance	103180-103975	USD	103180	103975	verified	S117	A	2026-10-29	2027-10-28	cycle	$103,180-$103,975; billed $98,788-$98,848	legacy		
+duke.coa.2026_27.min	duke	aid	2026-27 estimated total cost of attendance (min)	103180	USD	103180		verified	S117	A	2026-10-29	2027-10-28	cycle	$103,180-$103,975; billed $98,788-$98,848	migration_split	duke.coa.2026_27	
+duke.coa.2026_27.max	duke	aid	2026-27 estimated total cost of attendance (max)	103975	USD	103975		verified	S117	A	2026-10-29	2027-10-28	cycle	$103,180-$103,975; billed $98,788-$98,848	migration_split	duke.coa.2026_27	
+duke.coa.tuition	duke	aid	2026-27 tuition	$73,740	USD	73740.0		verified	S117	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.aid.h6_recipients	duke	aid	H6 international aid recipients 2025-26	215	count	215.0		verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.aid.h6_avg	duke	aid	H6 average institutional aid per international recipient 2025-26	$87,841	USD	87841.0		verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.aid.h6_total	duke	aid	H6 total institutional aid to internationals 2025-26	$18,885,746	USD	18885746.0		verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.aid.h2_fully_met	duke	aid	H2 students with need whose need was fully met	2,481 / 2,702 (91.8%)	text			verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.aid.h2_avg_loan	duke	aid	H2 average need-based loan	$4,452; average self-help $7,594	text			verified	S118	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.merit.karsh	duke	scholarships	Karsh International Scholarship coverage	tuition, room and board, fees, need above costs, three summers	text			verified	S123	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.merit.robertson	duke	scholarships	Robertson Scholars coverage and separate application	full tuition, room and board, most fees, 8 semesters; separate application	text			verified	S128	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.test.optional	duke	admissions	Duke test policy 2026-27	test-optional for first-year and transfer	text			verified	S112	A	2026-10-29	2027-10-28	cycle		legacy		
+duke.visa.i20_process	duke	visa	Duke I-20 process	accept; webform + Academic Objective + funding + passport; school forwards to DVS; ~2 weeks	text			verified	S124,S125	A	2026-10-29	2027-10-28	cycle		legacy		
+visa.global.refusal	visa	visa	Global refusal rate 35% is an unweighted country average	true; not applicant-weighted; FY2025	text			verified	S141	B	2026-04-30	2027-04-28	annual		legacy		
+aid.h6.definition	aid	aid	CDS H6 definition	recipient count + average + total institutional aid (need-based OR non-need-based); % need met is H2 line I, all students	text			verified	S118	A	2026-10-29	2028-10-27	biennial		legacy		
+aid.need_blind.intl	aid	aid	Need-blind international list	Harvard Yale Princeton MIT Amherst Dartmouth Bowdoin; Brown Class 2029; Notre Dame/W&L caveats	text			verified	S150,S151,S152,S153,S154,S155,S156,S157,S158	A	2026-10-29	2027-10-28	cycle		legacy		
+visa.educationusa.centers	visa	visa	EducationUSA Bangladesh footprint	4 advising centres (not 3); 6 libraries; EducationUSA-Bangla@state.gov	text			verified	S142	A	2026-08-27	2027-08-27	annual		legacy		
+duke.aid.css_code	usapp	aid	Duke: The CSS Profile code is 5156	5156	count	5156.0		verified	S567	A	2026-11-10	2027-11-10	cycle		anchor		
+duke.deadline.ed	usapp	deadline	November 2 , but its Early Decision aid	November 2	date			verified	S564	A	2026-11-10	2027-11-10	cycle		anchor		
+nyu.aid.css_code	usapp	aid	NYU: The CSS Profile code is 2785 — not	2785	count	2785.0		verified	S563	A	2026-11-10	2027-11-10	cycle		anchor		
+williams.aid.css_code	usapp	aid	Williams: The CSS Profile code is 3965	3965	count	3965.0		verified	S559	A	2026-11-10	2027-11-10	cycle		anchor		
+princeton.policy.need_blind_intl	princeton	aid	Need-blind for international applicants	true	bool			verified	S158	A	2026-11-10	2027-11-10	cycle	Princeton admission is need-blind — there is no disadvantage in the admission process for financial aid applicants.	authoring		
+princeton.policy.full_need_intl	princeton	aid	Full demonstrated need met for admitted internationals	true	bool			verified	S158,S302	A	2026-11-10	2027-11-10	cycle	The full need of all admitted international students is met the same as it is for students from the United States.	authoring		
+princeton.policy.no_loans	princeton	aid	No loan required in the aid offer	true	bool			verified	S158,S300	A	2026-11-10	2027-11-10	cycle	Students who qualify for financial aid will receive a grant, rather than a loan that has to be repaid.	authoring		
+princeton.policy.merit	princeton	aid	Academic or athletic merit scholarships	none	policy			verified	S158	A	2026-11-10	2036-11-07	static	Princeton does not offer academic or athletic merit scholarships.	authoring		
+princeton.aid.reapply_annual	princeton	aid	Aid application must be renewed each year	true	bool			verified	S300	A	2026-11-10	2027-11-10	cycle	Current undergraduates must apply for financial aid each year.	authoring		
+princeton.aid.full_need_yearly	princeton	aid	Full demonstrated need met every year	true	bool			verified	S300,S302	A	2026-11-10	2027-11-10	cycle	It is our policy to meet full demonstrated need each year.	authoring		
+princeton.coa.2026_27	princeton	aid	Cost of attendance 2026-27 (student budget)	94624	USD	94624		verified	S300	A	2026-11-10	2027-11-10	cycle	The estimated cost of attendance for 2026-27 is $94,624.	authoring		
+princeton.coa.tuition	princeton	aid	Tuition 2026-27	68140	USD	68140		verified	S300	A	2026-11-10	2027-11-10	cycle	Tuition: $68,140	authoring		
+princeton.coa.housing	princeton	aid	Housing 2026-27	13010	USD	13010		verified	S300	A	2026-11-10	2027-11-10	cycle	Housing: $13,010	authoring		
+princeton.coa.food	princeton	aid	Food 2026-27	9110	USD	9110		verified	S300	A	2026-11-10	2027-11-10	cycle	Food: $9,110	authoring		
+princeton.coa.books	princeton	aid	Books, course materials, supplies, equipment 2026-27	1050	USD	1050		verified	S300	A	2026-11-10	2027-11-10	cycle	Books, course materials, supplies, and equipment: $1,050	authoring		
+princeton.coa.personal	princeton	aid	Miscellaneous personal expenses 2026-27	3000	USD	3000		verified	S300	A	2026-11-10	2027-11-10	cycle	Miscellaneous personal expenses: $3,000	authoring		
+princeton.coa.transport.min	princeton	aid	Transportation, low end of the published range	50	USD	50		verified	S300	A	2026-11-10	2027-11-10	cycle	The cost of transportation will vary but may range between $50 and $5,000.	authoring		
+princeton.coa.transport.max	princeton	aid	Transportation, high end of the published range	5000	USD	5000		verified	S300	A	2026-11-10	2027-11-10	cycle	The cost of transportation will vary but may range between $50 and $5,000.	authoring		
+princeton.deadline.scea	princeton	admissions	Single-choice early action application deadline	November 1	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Nov. 1 — Application with Princeton-specific Questions Due	authoring		
+princeton.deadline.rd	princeton	admissions	Regular decision application deadline	January 1	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Jan. 1 — Application with Princeton-specific Questions Due	authoring		
+princeton.deadline.arts_scea	princeton	admissions	Optional Arts Supplement deadline, early action	November 6	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Nov. 6 — Optional Arts Supplement Due	authoring		
+princeton.deadline.arts_rd	princeton	admissions	Optional Arts Supplement deadline, regular decision	January 8	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Jan. 8 — Optional Arts Supplement Due	authoring		
+princeton.deadline.aid_scea	princeton	aid	Princeton Financial Aid Application deadline, early action	November 9	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Nov. 9 — Princeton Financial Aid Application Due	authoring		
+princeton.deadline.aid_rd	princeton	aid	Princeton Financial Aid Application deadline, regular decision	February 1	date			verified	S304	A	2026-11-10	2027-11-10	cycle	Feb. 1 — Princeton Financial Aid Application Due	authoring		
+princeton.deadline.reply	princeton	admissions	Candidate reply date	May 1	date			verified	S304	A	2026-11-10	2027-11-10	cycle	May 1 — Candidate's Reply Date	authoring		
+princeton.aid.form	princeton	aid	Financial aid application form used	PFAA	policy			verified	S304	A	2026-11-10	2027-11-10	cycle	Princeton Financial Aid Application Due	authoring		
+princeton.policy.scea_binding	princeton	admissions	Single-choice early action is binding	false	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	Princeton University's single-choice early action program is a nonbinding process.	authoring		
+princeton.policy.scea_restriction	princeton	admissions	Early action bars other private early applications	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	If you apply single-choice early action on Nov. 1, you may not apply to an early program at any other private college or university within the United States.	authoring		
+princeton.aid.deadline_conflict	princeton	aid	Aid-deadline wording conflict across two official pages	discrepancy	policy			discrepancy	S304,S302	A	2026-11-10	2027-11-10	event	Dates page: PFAA due Nov. 9 (early action). Aid FAQ: apply by November 1st if applying Early Action.	authoring		discrepancy
+princeton.aid.outside_scholarship_reduces_grant	princeton	aid	Outside scholarships reduce the Princeton grant	true	bool			verified	S302	A	2026-11-10	2027-11-10	cycle	Outside/third-party scholarships reduce Princeton grant.	authoring		
+princeton.aid.tax_nonresident	princeton	aid	US withholding tax applies to grant aid above tuition for non-US tax residents	true	bool			verified	S302	A	2026-11-10	2027-11-10	cycle	For Non-US tax residents, the University is required to withhold taxes on grant aid in excess of tuition each term.	authoring		
+princeton.aid.debt_avg_borrowers	princeton	aid	Average total indebtedness for students who borrow	9600	USD	9600		verified	S302	A	2026-11-10	2027-11-10	cycle	For students who choose to borrow, the average total indebtedness is about $9,600.	authoring		
+princeton.aid.work_hours	princeton	aid	Expected weekly work hours for first-year aid students	9	count	9		verified	S302	A	2026-11-10	2027-11-10	cycle	We typically expect first-year students to work 9 hours per week.	authoring		
+princeton.aid.both_parents	princeton	aid	Both parents must submit financial information	true	bool			verified	S302	A	2026-11-10	2027-11-10	cycle	Yes. Princeton requires both parents to provide financial information in most cases.	authoring		
+princeton.aid.no_min_gpa	princeton	aid	Minimum GPA required to remain on financial aid	none	policy			verified	S302	A	2026-11-10	2036-11-07	static	There is no minimum GPA requirement to remain on financial aid.	authoring		
+princeton.aid.debt_free_pct	princeton	aid	Share of recent seniors graduating debt free	89	pct	89		discrepancy	S315,S302	A	2026-11-10	2027-11-10	cycle	Cost & Aid page: 89% of recent seniors graduated debt free. Aid FAQ: 90% of recent Princeton seniors graduated debt free.	authoring		discrepancy
+princeton.app.common_app	princeton	admissions	Common Application required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	Nov. 1 — Application with Princeton-specific Questions Due	authoring		
+princeton.app.princeton_questions	princeton	admissions	Princeton-specific Questions required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	Application with Princeton-specific Questions Due	authoring		
+princeton.app.graded_written_paper	princeton	admissions	Graded written paper required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	Graded Written Paper Due	authoring		
+princeton.app.school_report	princeton	admissions	School Report required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	School Report, School Counselor Letter and Transcript	authoring		
+princeton.app.counselor_letter	princeton	admissions	School Counselor Letter required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	School Report, School Counselor Letter and Transcript	authoring		
+princeton.app.transcript	princeton	admissions	Transcript required	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	School Report, School Counselor Letter and Transcript	authoring		
+princeton.app.teacher_evals	princeton	admissions	Number of teacher evaluation forms required	2	count	2		verified	S304	A	2026-11-10	2027-11-10	cycle	Teacher Evaluation Form 1; Teacher Evaluation Form 2	authoring		
+princeton.app.english_test	princeton	admissions	English proficiency tests accepted when applicable	TOEFL,IELTS,DET,PTE	policy			verified	S304	A	2026-11-10	2027-11-10	cycle	DET, TOEFL, IELTS Academic or PTE Academic Test Completed (if applicable)	authoring		
+princeton.app.arts_supplement_optional	princeton	admissions	Optional Arts Supplement	true	bool			verified	S304	A	2026-11-10	2027-11-10	cycle	Optional Arts Supplement Due	authoring		
+princeton.h6.recipients	princeton	aid	International aid recipients, CDS H6	597	count	597		verified	S301	A	2026-11-10	2028-11-09	biennial	We report 597 recipients, $86,736 average, $51,781,584 total.	authoring		
+princeton.h6.avg_award	princeton	aid	Average institutional award to internationals, CDS H6	86736	USD	86736		verified	S301	A	2026-11-10	2028-11-09	biennial	Average dollar amount of institutional aid awarded to nonresidents: $86,736.	authoring		
+princeton.h6.total	princeton	aid	Total institutional aid to internationals, CDS H6	51781584	USD	51781584		verified	S301	A	2026-11-10	2028-11-09	biennial	Total institutional aid to nonresidents: $51,781,584.	authoring		
+princeton.intl.enrollment	princeton	aid	Degree-seeking international undergraduates	758	count	758		verified	S301	A	2026-11-10	2028-11-09	biennial	Nonresidents, degree-seeking undergraduates: 758.	authoring		
+princeton.h2.need_met_pct	princeton	aid	Share of need met for aided students, CDS H2 line I	100	pct	100		verified	S301	A	2026-11-10	2028-11-09	biennial	On average, the percentage of need that was met: 100.0%.	authoring		
+princeton.h2.avg_package	princeton	aid	Average aid package for aided full-time undergraduates	80837	USD	80837		verified	S301	A	2026-11-10	2028-11-09	biennial	Average financial aid package of those in line d: $80,837.	authoring		
+princeton.aid.app_fee	princeton	admissions	Application fee	75	USD	75		verified	S301	A	2026-11-10	2027-11-10	cycle	Amount of application fee: $75.	authoring		
+princeton.aid.app_fee_waiver	princeton	admissions	Application fee waivable for financial need	true	bool			verified	S301	A	2026-11-10	2027-11-10	cycle	Can it be waived for applicants with financial need? Yes.	authoring		
+princeton.test.policy	princeton	admissions	SAT/ACT policy for the 2026-27 cycle	optional	policy			verified	S301	A	2026-11-10	2027-11-10	cycle	Princeton is test optional through the 2026-27 cycle. Applications without test scores will be considered complete.	authoring		
+princeton.sat.composite.min	princeton	admissions	SAT composite, 25th percentile	1490	count	1490		verified	S301	A	2026-11-10	2028-11-09	biennial	SAT Composite 25th percentile 1490.	authoring		
+princeton.sat.composite.max	princeton	admissions	SAT composite, 75th percentile	1530	count	1530		verified	S301	A	2026-11-10	2028-11-09	biennial	SAT Composite 75th percentile 1560 (50th 1530).	authoring		
+princeton.intl.applicants	princeton	admissions	First-year international applicants, Fall 2025	10567	count	10567		verified	S301	A	2026-11-10	2027-11-10	cycle	International applicants: 10,567 (known physical address at time of application).	authoring		
+princeton.intl.admits	princeton	admissions	First-year international admits, Fall 2025	241	count	241		verified	S301	A	2026-11-10	2027-11-10	cycle	International admits: 241.	authoring		
+princeton.intl.enrolled_first_year	princeton	admissions	International students enrolled in the first-year class	186	count	186		verified	S301	A	2026-11-10	2028-11-09	biennial	International enrolled: 186.	authoring		

@@ -23,6 +23,17 @@ _GAZETTEER = (
 )
 _AMBIGUOUS = {"Brown", "Rice", "Penn", "Williams", "Duke", "Michigan"}
 
+# A student writing in Bangla script writes the school name transliterated. These are the
+# forms that actually appear in student messages, not a full transliteration system.
+BANGLA_NAMES: dict[str, tuple[str, ...]] = {
+    "princeton": ("প্রিন্সটন", "প্রিন্সটোন",),
+    "mit": ("এমআইটি", "এম আই টি", "মিট", "এম.আই.টি"),
+    "duke": ("ডিউক",),
+    "williams": ("উইলিয়ামস", "উইলিয়ামস", "উইলিয়ামস"),
+    "nyu": ("এনওয়াইইউ", "এনওয়াইইউ", "এনওয়াইউ", "নিউ ইয়র্ক বিশ্ববিদ্যালয়"),
+}
+BANGLA_VISA = ("ভিসা", "ভীসা", "ভিসার")
+
 
 def _rx(name: str, ci: bool) -> re.Pattern[str]:
     pat = name.upper() if (name.isupper() or len(name) <= 3) else name
@@ -77,6 +88,12 @@ def find_schools(text: str, ledger: Ledger) -> tuple[list[str], list[str]]:
         # typo tolerance against any word in the message
         if any(_near(w, s) for w in words if len(w) >= 4):
             known.append(s)
+    # Bangla-script names, matched by substring: they have no word boundaries in the
+    # Latin sense and the student may glue them to a Bangla suffix.
+    for school, forms in BANGLA_NAMES.items():
+        if school in covered and any(f in text for f in forms):
+            if school not in known:
+                known.append(school)
     for g in _GAZETTEER:
         low = g.lower()
         if low in covered:
